@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concord Plumbing & Heating — Built behind Toronto's most trusted addresses.</title>
+<meta name="description" content="Toronto's design-build mechanical contractor. Plumbing, sheet metal, and HVAC for industrial, commercial, and institutional projects.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Preload first carousel image for snappy hero -->
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1920&q=80">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <span class="brand-mark">C</span>
+      <span>Concord</span>
+    </a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <span class="has-dropdown">
+        <a href="projects.html">Sectors</a>
+        <div class="dropdown">
+          <a href="sector-commercial-office.html">Commercial Office <span></span></a>
+          <a href="sector-design-build.html">Design Build <span></span></a>
+          <a href="sector-institutional.html">Institutional <span></span></a>
+          <a href="sector-dealerships.html">Dealerships <span></span></a>
+          <a href="sector-retail-recreation.html">Retail &amp; Recreation <span></span></a>
+        </div>
+      </span>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Start a project ›</a>
+    <button class="menu-btn" id="mb" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="nm">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="sector-commercial-office.html">Commercial Office</a>
+    <a href="sector-design-build.html">Design Build</a>
+    <a href="sector-institutional.html">Institutional</a>
+    <a href="sector-dealerships.html">Dealerships</a>
+    <a href="sector-retail-recreation.html">Retail &amp; Recreation</a>
+    <a href="projects.html">All Projects</a>
+    <a href="contact.html" style="color: var(--blue);">Contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO + CAROUSEL ============ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg">
+    <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1920&q=80');"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grid-overlay"></div>
+
+  <!-- Floating circuit traces -->
+  <svg class="hero-svg-fx" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#2997FF" stroke-width="1.5" fill="none" opacity="0.7">
+      <path d="M0 720 L240 720 L240 580 L520 580 L520 480 L760 480" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1440 180 L1200 180 L1200 320 L900 320 L900 240 L660 240" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="100" dur="8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g fill="#2997FF">
+      <circle cx="240" cy="720" r="4">
+        <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="480" r="4">
+        <animate attributeName="r" values="4;7;4" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="900" cy="240" r="4">
+        <animate attributeName="r" values="4;7;4" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="dot"></span>
+      Now booking Q3 2026 · UA 46 · SMW 30
+    </div>
+
+    <h1>
+      <span class="word"><span class="inner">Built</span></span>
+      <span class="word"><span class="inner">behind</span></span>
+      <span class="word"><span class="inner">Toronto&rsquo;s</span></span>
+      <span class="word light"><span class="inner">most</span></span>
+      <span class="word light"><span class="inner">trusted</span></span>
+      <span class="word light"><span class="inner">addresses.</span></span>
+    </h1>
+
+    <p class="lede">Three decades of design-build mechanical contracting — plumbing, sheet metal, and HVAC delivered as one accountable scope across Toronto&rsquo;s industrial, commercial, and institutional landscape.</p>
+
+    <div class="hero-ctas">
+      <a href="#contact" class="hero-cta primary">Start a project</a>
+      <a href="#highlights" class="hero-cta ghost">See our capabilities</a>
+    </div>
+
+    <div class="hero-meta">
+      <div class="item"><span class="k">Founded</span><span class="v">Toronto, ON</span></div>
+      <div class="item"><span class="k">Tenure</span><span class="v">30+ years</span></div>
+      <div class="item"><span class="k">Direct line</span><span class="v">905·265·0660</span></div>
+    </div>
+  </div>
+
+  <div class="hero-controls" id="dots">
+    <div class="hero-dot active" data-i="0"></div>
+    <div class="hero-dot" data-i="1"></div>
+    <div class="hero-dot" data-i="2"></div>
+    <div class="hero-dot" data-i="3"></div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHTS / BENTO ============ -->
+<section class="section" id="highlights">
+  <div class="wrap-wide">
+    <div class="section-head rv">
+      <h2 class="display-2">Get the highlights. <span class="light">Three trades. One team.</span> <a href="#design-build">Take a closer look ›</a></h2>
+    </div>
+
+    <div class="bento rv-stagger">
+
+      <article class="b-card b-1 dark">
+        <div>
+          <div class="label">Design-Build</div>
+          <div class="title" style="font-size: clamp(28px, 3vw, 44px); max-width: 460px; margin-bottom: 16px;">Engineered &amp; installed by the same hands that drew it.</div>
+          <div class="copy" style="max-width: 440px;">Pre-construction, BIM coordination, and field execution under one roof — fewer handoffs, fewer surprises.</div>
+        </div>
+        <div class="b-visual">
+          <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <defs>
+              <linearGradient id="bg1" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#101013"/>
+                <stop offset="1" stop-color="#000"/>
+              </linearGradient>
+              <linearGradient id="line1" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0" stop-color="#2997FF" stop-opacity="0"/>
+                <stop offset=".5" stop-color="#2997FF"/>
+                <stop offset="1" stop-color="#2997FF" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="240" fill="url(#bg1)"/>
+            <g stroke="#2a2a30" stroke-width="0.5">
+              <path d="M0 60 L600 60 M0 120 L600 120 M0 180 L600 180 M100 0 L100 240 M200 0 L200 240 M300 0 L300 240 M400 0 L400 240 M500 0 L500 240"/>
+            </g>
+            <g stroke="#3a3a42" stroke-width="1.2" fill="none">
+              <path d="M150 200 L300 130 L450 200 L300 270 Z" opacity="0.5"/>
+              <path d="M150 200 L150 100 L300 30 L450 100 L450 200" opacity="0.7"/>
+              <path d="M300 30 L300 130" opacity="0.7"/>
+            </g>
+            <path d="M80 180 L180 180 L180 110 L320 110 L320 60 L520 60" stroke="#2a2a30" stroke-width="2" fill="none"/>
+            <path d="M80 180 L180 180 L180 110 L320 110 L320 60 L520 60" stroke="url(#line1)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="60 540">
+              <animate attributeName="stroke-dashoffset" from="0" to="-600" dur="3.5s" repeatCount="indefinite"/>
+            </path>
+            <circle r="4" fill="#2997FF">
+              <animateMotion dur="3.5s" repeatCount="indefinite" path="M80 180 L180 180 L180 110 L320 110 L320 60 L520 60"/>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.5s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="80" cy="180" r="5" fill="#2997FF"/>
+            <circle cx="520" cy="60" r="5" fill="#2997FF"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="b-card b-2">
+        <div>
+          <div class="label">Tenure</div>
+          <div class="title">30+ years on the tools.</div>
+          <div class="copy">Three decades of mechanical contracting across the GTA&rsquo;s most demanding projects.</div>
+        </div>
+        <div class="b-visual" style="display: flex; align-items: flex-end; min-height: 60px;">
+          <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg" style="width: 100%;">
+            <line x1="10" y1="20" x2="190" y2="20" stroke="#D2D2D7" stroke-width="2"/>
+            <line x1="10" y1="20" x2="190" y2="20" stroke="#0071E3" stroke-width="2" stroke-linecap="round" stroke-dasharray="180" stroke-dashoffset="180">
+              <animate attributeName="stroke-dashoffset" values="180;0" dur="2.5s" begin="0.3s" fill="freeze"/>
+            </line>
+            <g fill="#0071E3">
+              <circle cx="10" cy="20" r="3"/>
+              <circle cx="190" cy="20" r="4"/>
+            </g>
+            <g font-family="-apple-system, sans-serif" font-size="10" fill="#86868B" font-weight="500">
+              <text x="10" y="14">EST.</text>
+              <text x="190" y="14" text-anchor="end">NOW</text>
+            </g>
+          </svg>
+        </div>
+      </article>
+
+      <article class="b-card b-3 dark">
+        <div>
+          <div class="label">Workforce</div>
+          <div class="title">Two unions.<br>One standard.</div>
+          <div class="copy">UA Local 46 plumbers &amp; steamfitters. SMW Local 30 sheet metal workers.</div>
+        </div>
+        <div class="b-visual" style="display: flex; align-items: flex-end; gap: 12px; min-height: 80px;">
+          <div style="flex:1; padding: 14px; border-radius: 12px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
+            <div style="font-size: 22px; font-weight: 600; letter-spacing: -0.025em;">UA 46</div>
+            <div style="font-size: 11px; color: var(--paper-d); margin-top: 2px;">Plumbers · Steamfitters</div>
+          </div>
+          <div style="flex:1; padding: 14px; border-radius: 12px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
+            <div style="font-size: 22px; font-weight: 600; letter-spacing: -0.025em;">SMW 30</div>
+            <div style="font-size: 11px; color: var(--paper-d); margin-top: 2px;">Sheet Metal Workers</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="b-card b-4" style="background: linear-gradient(135deg, #E8F4FF, #D6E9FF);">
+        <div>
+          <div class="label">Track record</div>
+          <div class="title" style="max-width: 380px;">Backwards-scheduled from your launch date.</div>
+          <div class="copy" style="max-width: 380px;">Big-box openings, dealership grand openings, school year starts — we plan around your immovable date.</div>
+        </div>
+        <div class="b-visual" style="display: flex; align-items: flex-end; justify-content: flex-end; min-height: 80px;">
+          <svg viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 320px;">
+            <line x1="0" y1="80" x2="240" y2="80" stroke="#0071E3" stroke-width="1" opacity="0.4"/>
+            <g fill="#0071E3">
+              <rect x="22" y="80" width="16" height="0" rx="2" opacity="0.5">
+                <animate attributeName="height" values="0;25;25" keyTimes="0;0.4;1" dur="1.6s" begin="0.2s" fill="freeze"/>
+                <animate attributeName="y" values="80;55;55" keyTimes="0;0.4;1" dur="1.6s" begin="0.2s" fill="freeze"/>
+              </rect>
+              <rect x="62" y="80" width="16" height="0" rx="2" opacity="0.65">
+                <animate attributeName="height" values="0;40;40" keyTimes="0;0.4;1" dur="1.6s" begin="0.4s" fill="freeze"/>
+                <animate attributeName="y" values="80;40;40" keyTimes="0;0.4;1" dur="1.6s" begin="0.4s" fill="freeze"/>
+              </rect>
+              <rect x="102" y="80" width="16" height="0" rx="2" opacity="0.8">
+                <animate attributeName="height" values="0;50;50" keyTimes="0;0.4;1" dur="1.6s" begin="0.6s" fill="freeze"/>
+                <animate attributeName="y" values="80;30;30" keyTimes="0;0.4;1" dur="1.6s" begin="0.6s" fill="freeze"/>
+              </rect>
+              <rect x="142" y="80" width="16" height="0" rx="2">
+                <animate attributeName="height" values="0;60;60" keyTimes="0;0.4;1" dur="1.6s" begin="0.8s" fill="freeze"/>
+                <animate attributeName="y" values="80;20;20" keyTimes="0;0.4;1" dur="1.6s" begin="0.8s" fill="freeze"/>
+              </rect>
+              <rect x="182" y="80" width="16" height="0" rx="2">
+                <animate attributeName="height" values="0;72;72" keyTimes="0;0.4;1" dur="1.6s" begin="1s" fill="freeze"/>
+                <animate attributeName="y" values="80;8;8" keyTimes="0;0.4;1" dur="1.6s" begin="1s" fill="freeze"/>
+              </rect>
+            </g>
+            <line x1="0" y1="80" x2="240" y2="80" stroke="#0071E3" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="b-card b-5">
+        <div>
+          <div class="label">Coverage</div>
+          <div class="title" style="max-width: 320px;">GTA-wide, anchored in Etobicoke.</div>
+          <div class="copy" style="max-width: 340px;">Crews dispatched daily from our shop on Guided Court — across Toronto, Mississauga, Vaughan, Markham, and beyond.</div>
+        </div>
+        <div class="b-visual" style="min-height: 100px;">
+          <svg viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;" preserveAspectRatio="xMidYMid meet">
+            <g fill="none" stroke="#1D1D1F" stroke-width="0.6" opacity="0.18">
+              <circle cx="200" cy="100" r="40"/>
+              <circle cx="200" cy="100" r="80"/>
+              <circle cx="200" cy="100" r="120"/>
+              <circle cx="200" cy="100" r="160"/>
+            </g>
+            <g fill="none" stroke="#0071E3" stroke-width="1.5">
+              <circle cx="200" cy="100" r="14">
+                <animate attributeName="r" values="14;80;80" dur="3s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.6;0;0" dur="3s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="200" cy="100" r="14">
+                <animate attributeName="r" values="14;80;80" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.6;0;0" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+              </circle>
+            </g>
+            <circle cx="200" cy="100" r="6" fill="#0071E3"/>
+            <g fill="#1D1D1F">
+              <circle cx="140" cy="80" r="2.5"/>
+              <circle cx="260" cy="84" r="2.5"/>
+              <circle cx="170" cy="50" r="2.5"/>
+              <circle cx="240" cy="48" r="2.5"/>
+              <circle cx="120" cy="105" r="2.5"/>
+              <circle cx="280" cy="100" r="2.5"/>
+            </g>
+            <text x="208" y="103" font-size="10" font-weight="500" fill="#1D1D1F" letter-spacing="-0.02em">Toronto</text>
+          </svg>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPOTLIGHT — DESIGN BUILD ============ -->
+<section class="spotlight" id="design-build">
+  <div class="wrap rv-stagger">
+    <div class="label">Design-Build</div>
+    <h2>One drawing.<br>One team. <span class="light">One responsibility.</span></h2>
+    <p class="lede">Integrated planning, design, and construction — tailored, high-quality mechanical solutions delivered on time and on budget. Less coordination overhead. More accountability.</p>
+    <div class="ctas">
+      <a href="#contact" class="btn btn-primary dark">Submit drawings</a>
+      <a href="#" class="btn-link dark">How design-build works</a>
+    </div>
+
+    <div class="spotlight-vis">
+      <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+        <defs>
+          <linearGradient id="db-bg" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#1a1a1d"/>
+            <stop offset="1" stop-color="#0a0a0c"/>
+          </linearGradient>
+          <radialGradient id="db-glow">
+            <stop offset="0" stop-color="#2997FF" stop-opacity=".22"/>
+            <stop offset="1" stop-color="#2997FF" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="800" height="500" fill="url(#db-bg)"/>
+        <rect width="800" height="500" fill="url(#db-glow)"/>
+        <g stroke="#26262d" stroke-width="0.4">
+          <path d="M0 50 L800 50 M0 100 L800 100 M0 150 L800 150 M0 200 L800 200 M0 250 L800 250 M0 300 L800 300 M0 350 L800 350 M0 400 L800 400 M0 450 L800 450"/>
+          <path d="M50 0 L50 500 M100 0 L100 500 M150 0 L150 500 M200 0 L200 500 M250 0 L250 500 M300 0 L300 500 M350 0 L350 500 M400 0 L400 500 M450 0 L450 500 M500 0 L500 500 M550 0 L550 500 M600 0 L600 500 M650 0 L650 500 M700 0 L700 500 M750 0 L750 500"/>
+        </g>
+        <g stroke="#3a3a42" stroke-width="1.2" fill="none">
+          <rect x="120" y="100" width="560" height="300" rx="2"/>
+          <line x1="400" y1="100" x2="400" y2="400"/>
+          <line x1="120" y1="250" x2="680" y2="250"/>
+        </g>
+        <g stroke="#2997FF" stroke-width="1.5" fill="none">
+          <rect x="160" y="140" width="180" height="80" rx="3"/>
+          <text x="170" y="160" font-family="-apple-system, sans-serif" font-size="11" fill="#2997FF" font-weight="500" letter-spacing="-0.02em">MECH ROOM</text>
+          <line x1="180" y1="180" x2="180" y2="200"/>
+          <line x1="220" y1="180" x2="220" y2="200"/>
+          <line x1="260" y1="180" x2="260" y2="200"/>
+          <line x1="300" y1="180" x2="300" y2="200"/>
+        </g>
+        <g stroke="#2997FF" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M340 180 L420 180 L420 320 L600 320" stroke-dasharray="500" stroke-dashoffset="500">
+            <animate attributeName="stroke-dashoffset" from="500" to="0" dur="2.4s" begin="0.5s" fill="freeze"/>
+          </path>
+          <path d="M340 200 L460 200 L460 360 L640 360" stroke-dasharray="500" stroke-dashoffset="500" opacity="0.7">
+            <animate attributeName="stroke-dashoffset" from="500" to="0" dur="2.4s" begin="0.8s" fill="freeze"/>
+          </path>
+          <path d="M340 160 L520 160 L520 280" stroke-dasharray="300" stroke-dashoffset="300" opacity="0.5">
+            <animate attributeName="stroke-dashoffset" from="300" to="0" dur="2s" begin="1.1s" fill="freeze"/>
+          </path>
+        </g>
+        <circle r="3" fill="#fff">
+          <animateMotion dur="4s" begin="3s" repeatCount="indefinite" path="M340 180 L420 180 L420 320 L600 320"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4s" begin="3s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3" fill="#fff" opacity="0.7">
+          <animateMotion dur="4s" begin="3.6s" repeatCount="indefinite" path="M340 200 L460 200 L460 360 L640 360"/>
+          <animate attributeName="opacity" values="0;0.7;0.7;0" keyTimes="0;0.1;0.9;1" dur="4s" begin="3.6s" repeatCount="indefinite"/>
+        </circle>
+        <g fill="#2997FF">
+          <circle cx="600" cy="320" r="5"/>
+          <circle cx="640" cy="360" r="5" opacity="0.7"/>
+          <circle cx="520" cy="280" r="4" opacity="0.5"/>
+        </g>
+        <g font-family="-apple-system, sans-serif" font-size="10" fill="#86868B" letter-spacing="-0.01em">
+          <text x="610" y="312">FIXTURE A.01</text>
+          <text x="650" y="352">FIXTURE A.02</text>
+          <text x="125" y="115">FLOOR PLAN · PLUMBING</text>
+          <text x="660" y="115" text-anchor="end">SHEET P-101</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMERCIAL ============ -->
+<section class="feature light" id="commercial">
+  <div class="wrap-wide">
+    <div class="feature-grid">
+      <div class="rv">
+        <div class="eyebrow">Commercial</div>
+        <h3>The cornerstone of <span class="light">our business.</span></h3>
+        <p>New builds, renovations, and modifications across low-rise, mid-rise, big-box structures, dealerships, and medical buildings.</p>
+        <p>We work shoulder-to-shoulder with general contractors, architects, and engineers — keeping the mechanical scope on schedule, on budget, and on spec.</p>
+        <div class="ctas">
+          <a href="#contact" class="btn-link">Get a quote</a>
+          <a href="#sectors" class="btn-link">Sectors served</a>
+        </div>
+      </div>
+      <div class="feature-vis rv-scale">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <defs>
+            <linearGradient id="comm-bg" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF"/>
+              <stop offset="1" stop-color="#E8E8EC"/>
+            </linearGradient>
+          </defs>
+          <rect width="500" height="500" fill="url(#comm-bg)"/>
+          <rect x="60" y="120" width="140" height="320" fill="#D2D2D7" rx="2"/>
+          <g fill="#FFFFFF">
+            <rect x="74" y="140" width="20" height="24" rx="1"/><rect x="104" y="140" width="20" height="24" rx="1"/><rect x="134" y="140" width="20" height="24" rx="1"/><rect x="164" y="140" width="20" height="24" rx="1"/>
+            <rect x="74" y="178" width="20" height="24" rx="1"/><rect x="104" y="178" width="20" height="24" rx="1"/><rect x="134" y="178" width="20" height="24" rx="1"/><rect x="164" y="178" width="20" height="24" rx="1"/>
+            <rect x="74" y="216" width="20" height="24" rx="1"/><rect x="104" y="216" width="20" height="24" rx="1"/><rect x="134" y="216" width="20" height="24" rx="1"/><rect x="164" y="216" width="20" height="24" rx="1"/>
+            <rect x="74" y="254" width="20" height="24" rx="1"/><rect x="104" y="254" width="20" height="24" rx="1"/><rect x="134" y="254" width="20" height="24" rx="1"/><rect x="164" y="254" width="20" height="24" rx="1"/>
+            <rect x="74" y="292" width="20" height="24" rx="1"/><rect x="104" y="292" width="20" height="24" rx="1"/><rect x="134" y="292" width="20" height="24" rx="1"/><rect x="164" y="292" width="20" height="24" rx="1"/>
+            <rect x="74" y="330" width="20" height="24" rx="1"/><rect x="104" y="330" width="20" height="24" rx="1"/><rect x="134" y="330" width="20" height="24" rx="1"/><rect x="164" y="330" width="20" height="24" rx="1"/>
+            <rect x="74" y="368" width="20" height="24" rx="1"/><rect x="104" y="368" width="20" height="24" rx="1"/><rect x="134" y="368" width="20" height="24" rx="1"/><rect x="164" y="368" width="20" height="24" rx="1"/>
+          </g>
+          <rect x="200" y="200" width="240" height="240" fill="#1D1D1F" rx="2"/>
+          <g>
+            <rect x="220" y="220" width="32" height="38" rx="1" fill="#3A3A42">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="4s" repeatCount="indefinite" begin="0s"/>
+            </rect>
+            <rect x="262" y="220" width="32" height="38" rx="1" fill="#0071E3" opacity="0.85"/>
+            <rect x="304" y="220" width="32" height="38" rx="1" fill="#3A3A42">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="4s" repeatCount="indefinite" begin="1s"/>
+            </rect>
+            <rect x="346" y="220" width="32" height="38" rx="1" fill="#0071E3" opacity="0.85"/>
+            <rect x="388" y="220" width="32" height="38" rx="1" fill="#3A3A42">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="4s" repeatCount="indefinite" begin="2.5s"/>
+            </rect>
+          </g>
+          <g fill="#3A3A42">
+            <rect x="220" y="270" width="32" height="38" rx="1">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="5s" repeatCount="indefinite" begin="2s"/>
+            </rect>
+            <rect x="262" y="270" width="32" height="38" rx="1"/>
+            <rect x="304" y="270" width="32" height="38" rx="1">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="5s" repeatCount="indefinite" begin="3s"/>
+            </rect>
+            <rect x="346" y="270" width="32" height="38" rx="1"/>
+            <rect x="388" y="270" width="32" height="38" rx="1"/>
+            <rect x="220" y="320" width="32" height="38" rx="1"/>
+            <rect x="262" y="320" width="32" height="38" rx="1">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="6s" repeatCount="indefinite" begin="0.5s"/>
+            </rect>
+            <rect x="304" y="320" width="32" height="38" rx="1"/>
+            <rect x="346" y="320" width="32" height="38" rx="1"/>
+            <rect x="388" y="320" width="32" height="38" rx="1">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="6s" repeatCount="indefinite" begin="3.5s"/>
+            </rect>
+            <rect x="220" y="370" width="32" height="38" rx="1"/>
+            <rect x="262" y="370" width="32" height="38" rx="1"/>
+            <rect x="304" y="370" width="32" height="38" rx="1">
+              <animate attributeName="fill" values="#3A3A42;#0071E3;#3A3A42" dur="5s" repeatCount="indefinite" begin="4s"/>
+            </rect>
+            <rect x="346" y="370" width="32" height="38" rx="1"/>
+            <rect x="388" y="370" width="32" height="38" rx="1"/>
+          </g>
+          <rect x="0" y="440" width="500" height="60" fill="#C7C7CC"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HVAC ============ -->
+<section class="feature dark reverse" id="hvac">
+  <div class="wrap-wide">
+    <div class="feature-grid">
+      <div class="rv">
+        <div class="eyebrow dark">Sheet Metal &amp; HVAC</div>
+        <h3>Complex air systems, <span class="light">cleanly executed.</span></h3>
+        <p>Designed and installed across the ICI sector. Our SMW Local 30 unionized workforce holds every certification needed to deliver safe, code-compliant systems.</p>
+        <p>From the drawing board to commissioning day — fabricated in-shop, installed on-site, balanced to spec.</p>
+        <div class="ctas">
+          <a href="#contact" class="btn-link dark">Discuss your system</a>
+        </div>
+      </div>
+      <div class="feature-vis rv-scale">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <defs>
+            <linearGradient id="hvac-bg" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#1A1A1D"/>
+              <stop offset="1" stop-color="#0A0A0C"/>
+            </linearGradient>
+            <radialGradient id="hvac-glow" cx="50%" cy="40%" r="60%">
+              <stop offset="0" stop-color="#2997FF" stop-opacity=".18"/>
+              <stop offset="1" stop-color="#2997FF" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="500" height="500" fill="url(#hvac-bg)"/>
+          <rect width="500" height="500" fill="url(#hvac-glow)"/>
+          <g stroke="#3a3a42" stroke-width="1" fill="#1F1F22">
+            <rect x="180" y="200" width="140" height="100" rx="4"/>
+            <rect x="190" y="210" width="40" height="80" rx="2" fill="#26262C"/>
+            <circle cx="270" cy="250" r="22" fill="#26262C" stroke="#3a3a42"/>
+            <circle cx="270" cy="250" r="14" fill="#0a0a0c"/>
+          </g>
+          <g transform="translate(270 250)" fill="#2997FF">
+            <g>
+              <ellipse cx="0" cy="-10" rx="3" ry="10" opacity="0.85"/>
+              <ellipse cx="10" cy="0" rx="10" ry="3" opacity="0.85"/>
+              <ellipse cx="0" cy="10" rx="3" ry="10" opacity="0.85"/>
+              <ellipse cx="-10" cy="0" rx="10" ry="3" opacity="0.85"/>
+              <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite"/>
+            </g>
+            <circle cx="0" cy="0" r="3" fill="#0a0a0c"/>
+          </g>
+          <g stroke="#3a3a42" stroke-width="1.5" fill="none">
+            <path d="M180 230 L100 230 L100 380 L420 380 L420 270 L320 270"/>
+            <path d="M180 270 L120 270 L120 360 L400 360" opacity="0.5"/>
+          </g>
+          <g fill="#2997FF">
+            <rect x="160" y="375" width="24" height="10" rx="2" opacity="0.7"/>
+            <rect x="220" y="375" width="24" height="10" rx="2" opacity="0.85"/>
+            <rect x="280" y="375" width="24" height="10" rx="2"/>
+            <rect x="340" y="375" width="24" height="10" rx="2" opacity="0.7"/>
+          </g>
+          <g fill="#2997FF" opacity="0.7">
+            <circle cx="172" cy="395" r="2">
+              <animate attributeName="cy" values="385;425;385" dur="2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0;0.7;0" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="232" cy="395" r="2">
+              <animate attributeName="cy" values="385;425;385" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0;0.7;0" dur="2s" begin="0.4s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="292" cy="395" r="2">
+              <animate attributeName="cy" values="385;425;385" dur="2s" begin="0.8s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0;0.7;0" dur="2s" begin="0.8s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="352" cy="395" r="2">
+              <animate attributeName="cy" values="385;425;385" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0;0.7;0" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+            </circle>
+          </g>
+          <g font-family="-apple-system, sans-serif" font-size="10" fill="#86868B" letter-spacing="-0.01em">
+            <text x="186" y="195">AHU-1</text>
+            <text x="365" y="395">SUPPLY DIFFUSERS</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap-wide">
+    <div class="stats-grid rv-stagger">
+      <div class="stat">
+        <div class="n"><span data-count="30">0</span><span class="blue">+</span></div>
+        <div class="l">Years in mechanical contracting</div>
+      </div>
+      <div class="stat">
+        <div class="n"><span data-count="10">0</span><span class="blue">+</span></div>
+        <div class="l">Years operating as Concord</div>
+      </div>
+      <div class="stat">
+        <div class="n"><span data-count="3">0</span></div>
+        <div class="l">Disciplines, fully integrated</div>
+      </div>
+      <div class="stat">
+        <div class="n"><span data-count="2">0</span></div>
+        <div class="l">Union locals powering our crews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <div class="wrap-wide">
+    <div class="t-feature rv">
+      <div class="eyebrow">In their words</div>
+      <blockquote>&ldquo;Concord always takes an active and willing role on the Project Team. <span class="light">Their communication and organization are done at a high level.&rdquo;</span></blockquote>
+      <div class="who">Chart Construction</div>
+      <div class="role">Project Partner · GTA</div>
+    </div>
+
+    <div class="t-grid rv-stagger">
+      <div class="t-card">
+        <blockquote>&ldquo;Very competent and able to execute the work in an efficient manner. It is always a pleasure to work on projects where Concord is part of the team.&rdquo;</blockquote>
+        <div>
+          <div class="who-name">Spline Group</div>
+          <div class="who-role">Construction · Repeat partner</div>
+        </div>
+      </div>
+      <div class="t-card">
+        <blockquote>&ldquo;Concord has always performed in a respectful, professional manner — handling challenges with positive, confident ability.&rdquo;</blockquote>
+        <div>
+          <div class="who-name">Gen-Pro General Contracting</div>
+          <div class="who-role">4+ year partnership</div>
+        </div>
+      </div>
+      <div class="t-card">
+        <blockquote>&ldquo;All projects are run smoothly and cost efficiently. Great team players. We highly recommend them.&rdquo;</blockquote>
+        <div>
+          <div class="who-name">Suncity Developments</div>
+          <div class="who-role">Developer · GTA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTORS ============ -->
+<section class="sectors" id="sectors">
+  <div class="wrap-wide">
+    <div class="section-head rv">
+      <h2 class="display-2">Built for projects of <span class="light">every scale.</span></h2>
+    </div>
+
+    <div class="sectors-grid rv-stagger">
+      <a class="sec-card" href="#">
+        <div>
+          <div class="num">01</div>
+          <h4>Commercial Office Buildings</h4>
+          <p>Low-, mid-, and high-rise mechanical scope.</p>
+        </div>
+        <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+      </a>
+      <a class="sec-card" href="#">
+        <div>
+          <div class="num">02</div>
+          <h4>Design Build</h4>
+          <p>Integrated mechanical, end to end.</p>
+        </div>
+        <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+      </a>
+      <a class="sec-card" href="#">
+        <div>
+          <div class="num">03</div>
+          <h4>Institutional</h4>
+          <p>Schools, healthcare, civic — strict spec.</p>
+        </div>
+        <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+      </a>
+      <a class="sec-card" href="#">
+        <div>
+          <div class="num">04</div>
+          <h4>Car &amp; Truck Dealerships</h4>
+          <p>Service-bay plumbing &amp; HVAC to OEM standards.</p>
+        </div>
+        <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+      </a>
+      <a class="sec-card" href="#" style="grid-column: span 2;">
+        <div>
+          <div class="num">05</div>
+          <h4>Commercial Retail &amp; Recreation</h4>
+          <p>Big-box and recreational venues delivered on aggressive opening-day timelines. We schedule backwards from your launch.</p>
+        </div>
+        <div class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="cta-final" id="contact">
+  <div class="wrap rv-stagger">
+    <h2 class="display-2">Have a project? <span class="light">Let&rsquo;s build it.</span></h2>
+    <p class="lede">Send us drawings, a scope, or a rough timeline. We&rsquo;ll come back with a clear, accountable plan for delivery.</p>
+    <div class="ctas">
+      <a href="mailto:info@concordplumbing.ca" class="btn btn-primary">Contact us</a>
+      <a href="tel:9052650660" class="btn-link">Call 905-265-0660</a>
+    </div>
+
+    <div class="meta">
+      <div class="m-item">
+        <div class="m-label">Office</div>
+        <div class="m-value">102—86 Guided Court<br>Toronto, ON M9V 5H1</div>
+      </div>
+      <div class="m-item">
+        <div class="m-label">Email</div>
+        <div class="m-value"><a href="mailto:info@concordplumbing.ca">info@concordplumbing.ca</a></div>
+      </div>
+      <div class="m-item">
+        <div class="m-label">Hours</div>
+        <div class="m-value">Mon–Thu · 9 to 4<br>Fri · 9 to 12</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap-wide">
+    <div class="footer-disc">
+      Concord Plumbing &amp; Heating Inc. is a Toronto-based mechanical contractor serving the industrial, commercial, and institutional sectors. <strong>Proudly affiliated with United Association Local 46 and Sheet Metal Workers Local 30.</strong>
+    </div>
+
+    <div class="f-grid">
+      <div>
+        <h6>Studio</h6>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#highlights">Services</a></li>
+          <li><a href="#">Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sectors</h6>
+        <ul>
+          <li><a href="#">Commercial Office</a></li>
+          <li><a href="#">Design Build</a></li>
+          <li><a href="#">Institutional</a></li>
+          <li><a href="#">Dealerships</a></li>
+          <li><a href="#">Retail / Recreation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <ul>
+          <li><a href="tel:9052650660">905-265-0660</a></li>
+          <li><a href="mailto:info@concordplumbing.ca">info@concordplumbing.ca</a></li>
+          <li><a href="https://www.linkedin.com/company/concord-plumbing-heating-ltd" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Address</h6>
+        <ul>
+          <li>102—86 Guided Court</li>
+          <li>Toronto, ON M9V 5H1</li>
+          <li>Canada</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="f-bottom">
+      <div>Copyright © 2026 Concord Plumbing &amp; Heating Inc. All rights reserved.</div>
+      <div class="links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

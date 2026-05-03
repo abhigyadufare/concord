@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Institutional — Concord Plumbing & Heating</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="projects.css">
+<link rel="stylesheet" href="sector.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav scrolled" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">C</span><span>Concord</span></a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <span class="has-dropdown active">
+        <a href="projects.html">Sectors</a>
+        <div class="dropdown">
+          <a href="sector-commercial-office.html">Commercial Office <span></span></a>
+          <a href="sector-design-build.html">Design Build <span></span></a>
+          <a href="sector-institutional.html">Institutional <span></span></a>
+          <a href="sector-dealerships.html">Dealerships <span></span></a>
+          <a href="sector-retail-recreation.html">Retail &amp; Recreation <span></span></a>
+        </div>
+      </span>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Start a project ›</a>
+    <button class="menu-btn" id="mb" aria-label="Menu"><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile" id="nm">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="sector-commercial-office.html">Commercial Office</a>
+    <a href="sector-design-build.html">Design Build</a>
+    <a href="sector-institutional.html">Institutional</a>
+    <a href="sector-dealerships.html">Dealerships</a>
+    <a href="sector-retail-recreation.html">Retail &amp; Recreation</a>
+    <a href="projects.html">All Projects</a>
+    <a href="contact.html" style="color: var(--blue);">Contact</a>
+  </div>
+</nav>
+
+<!-- SECTOR HERO -->
+<section class="sector-hero">
+  <div class="sector-hero-bg">
+    <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=2400&q=80" alt="">
+  </div>
+  <div class="sector-hero-overlay"></div>
+  <div class="sector-hero-grid"></div>
+
+  <!-- Concentric pulse rings -->
+  <svg class="sector-hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#2997FF" stroke-width="1.2" opacity="0.7">
+      <circle cx="1100" cy="450" r="40">
+        <animate attributeName="r" values="40;220;220" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1100" cy="450" r="40">
+        <animate attributeName="r" values="40;220;220" dur="4s" begin="1.3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0" dur="4s" begin="1.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1100" cy="450" r="40">
+        <animate attributeName="r" values="40;220;220" dur="4s" begin="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0" dur="4s" begin="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <circle cx="1100" cy="450" r="6" fill="#2997FF"/>
+    <g stroke="#2997FF" stroke-width="1.5" fill="none" opacity="0.6">
+      <path d="M0 720 L240 720 L240 580 L520 580" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </svg>
+
+  <div class="sector-hero-inner">
+    <div class="rv-stagger in">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <span class="sep"></span>
+        <a href="projects.html">Sectors</a>
+        <span class="sep"></span>
+        <span class="current">Institutional</span>
+      </div>
+      <div class="sector-tag"><span class="num">3</span> Sector 03</div>
+      <h1 class="sector-title">Institutional <span class="light">work.</span></h1>
+      <p class="sector-lede">Schools, healthcare, and civic facilities — held to the strictest specs and delivered around the rhythms of public service.</p>
+    </div>
+
+    <div class="sector-meta rv">
+      <div class="sector-meta-row">
+        <span class="k">Sub-sectors</span>
+        <span class="v">Education · Health · Civic</span>
+      </div>
+      <div class="sector-meta-row">
+        <span class="k">Schedule sensitivity</span>
+        <span class="v">Phased + occupied</span>
+      </div>
+      <div class="sector-meta-row">
+        <span class="k">Compliance</span>
+        <span class="v">CSA · ICH · TDSB / TCDSB</span>
+      </div>
+      <div class="sector-meta-row">
+        <span class="k">Featured projects</span>
+        <span class="v"><span class="blue" data-project-count>3</span> case studies</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO BAND -->
+<section class="intro-band">
+  <div class="wrap-wide">
+    <div class="intro-band-inner rv-stagger">
+      <h2>Built around <span class="light">the people inside.</span></h2>
+      <div class="body">
+        <p>Institutional projects don't pause for construction. We've delivered mechanical retrofits in schools while classes were in session, in hospital wings adjacent to operating theatres, and in civic buildings welcoming the public every day of the build.</p>
+        <p>That demands a different kind of contractor — one who plans around occupancy, dust mitigation, infection control, and after-hours work as a baseline, not an afterthought.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="content-section">
+  <div class="wrap-wide">
+    <div class="content-head rv">
+      <div class="eyebrow">Capabilities</div>
+      <h2>Systems engineered for <span class="light">institutional rigour.</span></h2>
+    </div>
+
+    <div class="cap-tiles rv-stagger">
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+        <h4>School retrofits</h4>
+        <p>Phased mechanical upgrades during summer break — or live, occupancy-coordinated work during the academic year.</p>
+      </article>
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0016.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 002 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg></div>
+        <h4>Healthcare mechanical</h4>
+        <p>Medical-gas, dedicated exhaust, infection control, and pressure-relationship management for clinical environments.</p>
+      </article>
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8h14v13M9 21v-7h6v7M9 4h6v4H9z"/></svg></div>
+        <h4>Civic facilities</h4>
+        <p>Libraries, community centres, recreation complexes — public-spec mechanical for high-occupancy spaces.</p>
+      </article>
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h4>Phased delivery</h4>
+        <p>Multi-phase scheduling to keep operations live throughout multi-year capital programs.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects-section content-section alt">
+  <div class="wrap-wide">
+    <div class="sector-projects-head rv">
+      <h2>Selected institutional <span class="light">projects.</span></h2>
+      <div class="count-pill">
+        <span class="n" data-project-count>3</span> projects
+      </div>
+    </div>
+
+    <div class="projects-grid" id="sectorProjects" data-sector="institutional">
+      <!-- rendered by sector.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ADJACENT SECTORS -->
+<section class="adjacent-sectors">
+  <div class="wrap-wide">
+    <h3 class="rv">Explore other sectors</h3>
+    <div class="adjacent-grid rv-stagger">
+      <a class="adjacent-card" href="sector-commercial-office.html">
+        <span class="name">Commercial Office</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="adjacent-card" href="sector-design-build.html">
+        <span class="name">Design Build</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="adjacent-card" href="sector-dealerships.html">
+        <span class="name">Dealerships</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="adjacent-card" href="sector-retail-recreation.html">
+        <span class="name">Retail &amp; Recreation</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="cta-banner-inner rv-stagger">
+    <h2>Have an institutional project? <span class="light">We're listening.</span></h2>
+    <p>School boards, hospitals, and municipalities partner with us for the long haul. Tell us about your facility and program.</p>
+    <div class="ctas">
+      <a href="contact.html" class="btn btn-primary dark">Start a project</a>
+      <a href="projects.html" class="btn-link dark">See all projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap-wide">
+    <div class="footer-disc">
+      Concord Plumbing &amp; Heating Inc. is a Toronto-based mechanical contractor serving the industrial, commercial, and institutional sectors. <strong>Proudly affiliated with United Association Local 46 and Sheet Metal Workers Local 30.</strong>
+    </div>
+    <div class="f-grid">
+      <div>
+        <h6>Studio</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sectors</h6>
+        <ul>
+          <li><a href="sector-commercial-office.html">Commercial Office</a></li>
+          <li><a href="sector-design-build.html">Design Build</a></li>
+          <li><a href="sector-institutional.html">Institutional</a></li>
+          <li><a href="sector-dealerships.html">Dealerships</a></li>
+          <li><a href="sector-retail-recreation.html">Retail / Recreation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <ul>
+          <li><a href="tel:9052650660">905-265-0660</a></li>
+          <li><a href="mailto:info@concordplumbing.ca">info@concordplumbing.ca</a></li>
+          <li><a href="https://www.linkedin.com/company/concord-plumbing-heating-ltd" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Address</h6>
+        <ul>
+          <li>102—86 Guided Court</li>
+          <li>Toronto, ON M9V 5H1</li>
+          <li>Canada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div>Copyright © 2026 Concord Plumbing &amp; Heating Inc. All rights reserved.</div>
+      <div class="links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="project-data.js"></script>
+<script src="page.js"></script>
+<script src="sector.js"></script>
+</body>
+</html>

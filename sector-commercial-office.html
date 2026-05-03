@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Commercial Office Buildings — Concord Plumbing & Heating</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="projects.css">
+<link rel="stylesheet" href="sector.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav scrolled" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">C</span><span>Concord</span></a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <span class="has-dropdown active">
+        <a href="projects.html">Sectors</a>
+        <div class="dropdown">
+          <a href="sector-commercial-office.html">Commercial Office <span></span></a>
+          <a href="sector-design-build.html">Design Build <span></span></a>
+          <a href="sector-institutional.html">Institutional <span></span></a>
+          <a href="sector-dealerships.html">Dealerships <span></span></a>
+          <a href="sector-retail-recreation.html">Retail &amp; Recreation <span></span></a>
+        </div>
+      </span>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Start a project ›</a>
+    <button class="menu-btn" id="mb" aria-label="Menu"><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile" id="nm">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="sector-commercial-office.html">Commercial Office</a>
+    <a href="sector-design-build.html">Design Build</a>
+    <a href="sector-institutional.html">Institutional</a>
+    <a href="sector-dealerships.html">Dealerships</a>
+    <a href="sector-retail-recreation.html">Retail &amp; Recreation</a>
+    <a href="projects.html">All Projects</a>
+    <a href="contact.html" style="color: var(--blue);">Contact</a>
+  </div>
+</nav>
+
+<!-- SECTOR HERO -->
+<section class="sector-hero">
+  <div class="sector-hero-bg">
+    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2400&q=80" alt="">
+  </div>
+  <div class="sector-hero-overlay"></div>
+  <div class="sector-hero-grid"></div>
+
+  <!-- Floating circuit lines -->
+  <svg class="sector-hero-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#2997FF" stroke-width="1.5" fill="none">
+      <path d="M0 720 L240 720 L240 580 L520 580 L520 480 L760 480" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1440 280 L1200 280 L1200 420 L900 420" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="100" dur="8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g fill="#2997FF">
+      <circle cx="240" cy="720" r="4">
+        <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="900" cy="420" r="4">
+        <animate attributeName="r" values="4;7;4" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </svg>
+
+  <div class="sector-hero-inner">
+    <div class="rv-stagger in">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <span class="sep"></span>
+        <a href="projects.html">Sectors</a>
+        <span class="sep"></span>
+        <span class="current">Commercial Office</span>
+      </div>
+      <div class="sector-tag"><span class="num">1</span> Sector 01</div>
+      <h1 class="sector-title">Commercial <span class="light">office buildings.</span></h1>
+      <p class="sector-lede">Mechanical scope across low-, mid-, and high-rise commercial buildings — from heritage retrofits to ground-up towers shaping Toronto's skyline.</p>
+    </div>
+
+    <div class="sector-meta rv">
+      <div class="sector-meta-row">
+        <span class="k">Building heights</span>
+        <span class="v">2 — 50 storeys</span>
+      </div>
+      <div class="sector-meta-row">
+        <span class="k">Project mix</span>
+        <span class="v">New build · Retrofit · TI</span>
+      </div>
+      <div class="sector-meta-row">
+        <span class="k">Coverage</span>
+        <span class="v">Greater Toronto Area</span>
+      </div>
+      <div class="sector-meta-row">
+        <span class="k">Featured projects</span>
+        <span class="v"><span class="blue" data-project-count>3</span> case studies</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO BAND -->
+<section class="intro-band">
+  <div class="wrap-wide">
+    <div class="intro-band-inner rv-stagger">
+      <h2>The cornerstone of <span class="light">our business.</span></h2>
+      <div class="body">
+        <p>The commercial office sector is where Concord built its reputation. From Class-A towers in the Financial District to creative-class conversions in Liberty Village, our team delivers full mechanical scope on the immovable schedules that office construction demands.</p>
+        <p>We work shoulder-to-shoulder with general contractors, architects, and consulting engineers — keeping plumbing, drainage, and HVAC on track while every other trade is racing for the same ceiling space.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="content-section">
+  <div class="wrap-wide">
+    <div class="content-head rv">
+      <div class="eyebrow">Capabilities</div>
+      <h2>What we deliver in <span class="light">every commercial scope.</span></h2>
+    </div>
+
+    <div class="cap-tiles rv-stagger">
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 9h1M9 13h1M9 17h1M14 9h1M14 13h1M14 17h1"/></svg></div>
+        <h4>Domestic water systems</h4>
+        <p>Booster systems, hot-water recirculation, and pressure zones engineered for high-occupancy commercial loads.</p>
+      </article>
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M12 16v6M5 9l4 3M15 12l4-3M5 15l4-3M15 12l4 3"/></svg></div>
+        <h4>Sanitary &amp; storm</h4>
+        <p>Gravity and pumped systems, oil interceptors, sub-slab drainage, and roof-drain coordination.</p>
+      </article>
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h4>HVAC distribution</h4>
+        <p>Chilled-water, hot-water, and refrigerant piping integrated with the air-side scope from our SMW Local 30 team.</p>
+      </article>
+      <article class="cap-tile">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M3 6h18M3 18h12"/><circle cx="19" cy="18" r="2"/></svg></div>
+        <h4>Tenant fit-outs</h4>
+        <p>Coordinated TI scope from base-building tap-ins through to occupancy — including washroom rough-ins, kitchenettes, and AC.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects-section content-section alt">
+  <div class="wrap-wide">
+    <div class="sector-projects-head rv">
+      <h2>Selected projects <span class="light">from this sector.</span></h2>
+      <div class="count-pill">
+        <span class="n" data-project-count>3</span> projects
+      </div>
+    </div>
+
+    <div class="projects-grid" id="sectorProjects" data-sector="commercial-office">
+      <!-- rendered by sector.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ADJACENT SECTORS -->
+<section class="adjacent-sectors">
+  <div class="wrap-wide">
+    <h3 class="rv">Explore other sectors</h3>
+    <div class="adjacent-grid rv-stagger">
+      <a class="adjacent-card" href="sector-design-build.html">
+        <span class="name">Design Build</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="adjacent-card" href="sector-institutional.html">
+        <span class="name">Institutional</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="adjacent-card" href="sector-dealerships.html">
+        <span class="name">Dealerships</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="adjacent-card" href="sector-retail-recreation.html">
+        <span class="name">Retail &amp; Recreation</span>
+        <span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="cta-banner-inner rv-stagger">
+    <h2>Have a commercial project? <span class="light">Let's scope it.</span></h2>
+    <p>Send us drawings, an RFP, or a rough timeline. We'll come back with a clear, accountable plan for delivery.</p>
+    <div class="ctas">
+      <a href="contact.html" class="btn btn-primary dark">Start a project</a>
+      <a href="projects.html" class="btn-link dark">See all projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap-wide">
+    <div class="footer-disc">
+      Concord Plumbing &amp; Heating Inc. is a Toronto-based mechanical contractor serving the industrial, commercial, and institutional sectors. <strong>Proudly affiliated with United Association Local 46 and Sheet Metal Workers Local 30.</strong>
+    </div>
+    <div class="f-grid">
+      <div>
+        <h6>Studio</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sectors</h6>
+        <ul>
+          <li><a href="sector-commercial-office.html">Commercial Office</a></li>
+          <li><a href="sector-design-build.html">Design Build</a></li>
+          <li><a href="sector-institutional.html">Institutional</a></li>
+          <li><a href="sector-dealerships.html">Dealerships</a></li>
+          <li><a href="sector-retail-recreation.html">Retail / Recreation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <ul>
+          <li><a href="tel:9052650660">905-265-0660</a></li>
+          <li><a href="mailto:info@concordplumbing.ca">info@concordplumbing.ca</a></li>
+          <li><a href="https://www.linkedin.com/company/concord-plumbing-heating-ltd" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Address</h6>
+        <ul>
+          <li>102—86 Guided Court</li>
+          <li>Toronto, ON M9V 5H1</li>
+          <li>Canada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div>Copyright © 2026 Concord Plumbing &amp; Heating Inc. All rights reserved.</div>
+      <div class="links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="project-data.js"></script>
+<script src="page.js"></script>
+<script src="sector.js"></script>
+</body>
+</html>

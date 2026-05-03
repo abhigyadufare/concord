@@ -1,0 +1,357 @@
+/* =============================================================
+   CONCORD — sector.css
+   Styles specific to individual sector pages.
+   Builds on styles.css + page.css.
+   ============================================================= */
+
+/* ============ SECTOR HERO ============ */
+.sector-hero {
+  position: relative;
+  min-height: 72vh;
+  padding: 140px 22px 100px;
+  overflow: hidden;
+  color: var(--paper);
+  background: var(--black);
+  display: flex;
+  align-items: flex-end;
+}
+
+.sector-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.sector-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.06);
+  animation: sectorHeroIn 1.6s var(--ease) 0.1s forwards;
+}
+@keyframes sectorHeroIn {
+  to {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+}
+
+.sector-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 30%, rgba(10,10,12,0.9) 100%),
+    radial-gradient(ellipse at 70% 20%, rgba(41,151,255,0.18), transparent 60%);
+  pointer-events: none;
+}
+
+.sector-hero-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.5) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, transparent 0%, #000 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 50%, transparent 0%, #000 100%);
+}
+
+/* Floating SVG motion layer */
+.sector-hero-svg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+.sector-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 64px;
+  align-items: end;
+}
+
+.sector-hero .breadcrumbs {
+  margin-bottom: 28px;
+}
+.sector-hero .breadcrumbs,
+.sector-hero .breadcrumbs a {
+  color: rgba(255,255,255,0.7);
+}
+.sector-hero .breadcrumbs .current {
+  color: #fff;
+}
+
+.sector-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 24px;
+}
+.sector-tag .num {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--blue-d);
+  color: var(--black);
+  display: grid; place-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+  margin-left: -8px;
+}
+
+.sector-title {
+  font-size: clamp(48px, 8vw, 104px);
+  font-weight: 600;
+  line-height: 1.0;
+  letter-spacing: -0.04em;
+  color: #fff;
+  margin-bottom: 28px;
+}
+.sector-title .light {
+  font-weight: 400;
+  color: rgba(255,255,255,0.55);
+}
+
+.sector-lede {
+  font-size: clamp(18px, 1.5vw, 22px);
+  line-height: 1.45;
+  color: rgba(255,255,255,0.82);
+  letter-spacing: -0.012em;
+  max-width: 540px;
+}
+
+.sector-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px 0 0;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.sector-meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: baseline;
+}
+.sector-meta .k {
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sector-meta .v {
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+}
+.sector-meta .v .blue { color: var(--blue-d); }
+
+@media (max-width: 900px) {
+  .sector-hero {
+    min-height: auto;
+    padding: 110px 22px 70px;
+    align-items: stretch;
+  }
+  .sector-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* ============ SECTOR INTRO BAND ============ */
+.intro-band {
+  padding: 80px 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hair);
+}
+.intro-band-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr;
+  gap: 64px;
+  align-items: start;
+}
+.intro-band h2 {
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.028em;
+  color: var(--ink);
+}
+.intro-band h2 .light { font-weight: 400; color: var(--mute); }
+.intro-band .body {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  letter-spacing: -0.005em;
+}
+.intro-band .body p { margin-bottom: 16px; }
+.intro-band .body p:last-child { margin-bottom: 0; }
+
+@media (max-width: 800px) {
+  .intro-band { padding: 56px 0; }
+  .intro-band-inner { grid-template-columns: 1fr; gap: 28px; }
+}
+
+/* ============ CAPABILITIES TILES ============ */
+.cap-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.cap-tile {
+  background: var(--bg-2);
+  border-radius: var(--r-card);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 200px;
+  transition: transform 0.4s var(--ease), background 0.3s;
+}
+.cap-tile:hover { transform: translateY(-4px); background: var(--bg-3); }
+.cap-tile .ico {
+  width: 38px; height: 38px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.cap-tile .ico svg { width: 18px; height: 18px; stroke-width: 1.6; }
+.cap-tile h4 {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.018em;
+  color: var(--ink);
+}
+.cap-tile p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  letter-spacing: -0.005em;
+}
+@media (max-width: 1000px) {
+  .cap-tiles { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .cap-tiles { grid-template-columns: 1fr; }
+}
+
+/* ============ SECTOR PROJECTS HEADING ============ */
+.sector-projects-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.sector-projects-head h2 {
+  font-size: clamp(32px, 4.5vw, 56px);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  max-width: 600px;
+}
+.sector-projects-head h2 .light { font-weight: 400; color: var(--mute); }
+.sector-projects-head .count-pill {
+  font-size: 13px;
+  color: var(--mute);
+  font-variant-numeric: tabular-nums;
+  background: var(--bg-2);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+.sector-projects-head .count-pill .n {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ============ ADJACENT SECTORS NAV ============ */
+.adjacent-sectors {
+  padding: 80px 0;
+  background: var(--bg-2);
+  border-top: 1px solid var(--hair);
+}
+.adjacent-sectors h3 {
+  font-size: clamp(22px, 2.4vw, 28px);
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+  margin-bottom: 28px;
+}
+.adjacent-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.adjacent-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 24px;
+  background: var(--bg);
+  border-radius: 14px;
+  transition: background 0.3s, transform 0.4s var(--ease);
+  cursor: pointer;
+}
+.adjacent-card:hover {
+  background: var(--ink);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.adjacent-card .name {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+}
+.adjacent-card .arrow {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--bg-2);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  transition: all 0.3s var(--ease);
+}
+.adjacent-card:hover .arrow {
+  background: var(--blue-d);
+  color: var(--black);
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 800px) {
+  .adjacent-grid { grid-template-columns: 1fr 1fr; }
+  .adjacent-sectors { padding: 56px 0; }
+}
+@media (max-width: 480px) {
+  .adjacent-grid { grid-template-columns: 1fr; }
+}

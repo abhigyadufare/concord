@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — Concord Plumbing & Heating</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav scrolled" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">C</span><span>Concord</span></a>
+    <div class="nav-links">
+      <a href="about.html" class="active">About</a>
+      <a href="services.html">Services</a>
+      <span class="has-dropdown">
+        <a href="projects.html">Sectors</a>
+        <div class="dropdown">
+          <a href="sector-commercial-office.html">Commercial Office <span></span></a>
+          <a href="sector-design-build.html">Design Build <span></span></a>
+          <a href="sector-institutional.html">Institutional <span></span></a>
+          <a href="sector-dealerships.html">Dealerships <span></span></a>
+          <a href="sector-retail-recreation.html">Retail &amp; Recreation <span></span></a>
+        </div>
+      </span>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Start a project ›</a>
+    <button class="menu-btn" id="mb" aria-label="Menu"><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile" id="nm">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="sector-commercial-office.html">Commercial Office</a>
+    <a href="sector-design-build.html">Design Build</a>
+    <a href="sector-institutional.html">Institutional</a>
+    <a href="sector-dealerships.html">Dealerships</a>
+    <a href="sector-retail-recreation.html">Retail &amp; Recreation</a>
+    <a href="projects.html">All Projects</a>
+    <a href="contact.html" style="color: var(--blue);">Contact</a>
+  </div>
+</nav>
+
+<!-- ABOUT HERO -->
+<section class="about-hero">
+  <!-- Floating SVG circuits -->
+  <svg class="about-hero-svg" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#0071E3" stroke-width="1.2" fill="none" opacity="0.6">
+      <path d="M0 480 L240 480 L240 360 L520 360 L520 240 L760 240" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1440 120 L1200 120 L1200 280 L900 280" stroke-dasharray="4 6">
+        <animate attributeName="stroke-dashoffset" from="0" to="100" dur="8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g fill="#0071E3">
+      <circle cx="240" cy="480" r="3.5">
+        <animate attributeName="r" values="3.5;6;3.5" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="900" cy="280" r="3.5">
+        <animate attributeName="r" values="3.5;6;3.5" dur="2.4s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" begin="1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </svg>
+
+  <div class="about-hero-inner">
+    <div class="breadcrumbs">
+      <a href="index.html">Home</a>
+      <span class="sep"></span>
+      <span class="current">About</span>
+    </div>
+    <h1>
+      <span class="word"><span class="inner">A</span></span>
+      <span class="word"><span class="inner">name</span></span>
+      <span class="word"><span class="inner">contractors</span></span><br>
+      <span class="word light"><span class="inner">stake</span></span>
+      <span class="word light"><span class="inner">their</span></span>
+      <span class="word light"><span class="inner">schedules</span></span>
+      <span class="word light"><span class="inner">on.</span></span>
+    </h1>
+    <p class="lede">For three decades, Concord Plumbing &amp; Heating has been the mechanical contractor Toronto's general contractors call when the schedule cannot slip and the spec cannot bend.</p>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="founder-section">
+  <div class="wrap-wide">
+    <div class="founder-grid">
+      <div class="founder-portrait rv-scale">
+        <div class="founder-portrait-bg"></div>
+        <span class="badge"><span class="dot"></span>Founder</span>
+        <div class="signature">
+          <div class="name">Paul Postiglione</div>
+          <div class="title">Founder &amp; Partner</div>
+        </div>
+      </div>
+
+      <div class="founder-text rv">
+        <div class="eyebrow">The story</div>
+        <h2>Apprentice at <em>16</em>. Licensed by <em>19</em>. <span class="light">Three decades later, still on the floor.</span></h2>
+        <p>Paul Postiglione earned his full plumbing license at 19 — younger than most apprentices finish their trade. He went on to establish his own contracting shop on the back of design-build opportunities that other firms wouldn't touch, and grew it into one of the GTA's most-relied-upon ICI mechanical contractors.</p>
+        <p>Today, he sits on the Board of the Mechanical Contractors Association of Toronto and chairs its Small Contractors Committee — but you'll still find him on a job site before the rebar lands. The trade taught him that respect comes from showing up.</p>
+
+        <div class="founder-credentials">
+          <div class="cred">
+            <strong>Licensed plumber</strong>
+            Full provincial licence, age 19
+          </div>
+          <div class="cred">
+            <strong>MCAT Board Member</strong>
+            Mechanical Contractors Assoc. of Toronto
+          </div>
+          <div class="cred">
+            <strong>SCC Chair</strong>
+            Small Contractors Committee
+          </div>
+          <div class="cred">
+            <strong>30+ years</strong>
+            Mechanical contracting in the GTA
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAT BAND -->
+<div class="stat-band">
+  <div class="cell rv">
+    <div class="n"><span data-count="30">0</span><span class="blue">+</span></div>
+    <div class="l">Years in mechanical contracting</div>
+  </div>
+  <div class="cell rv">
+    <div class="n"><span data-count="10">0</span><span class="blue">+</span></div>
+    <div class="l">Years operating as Concord</div>
+  </div>
+  <div class="cell rv">
+    <div class="n"><span data-count="3">0</span></div>
+    <div class="l">Disciplines, fully integrated</div>
+  </div>
+  <div class="cell rv">
+    <div class="n"><span data-count="2">0</span></div>
+    <div class="l">Union locals powering our crews</div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<section class="timeline-section">
+  <div class="wrap">
+    <div class="content-head center rv">
+      <div class="eyebrow">Our history</div>
+      <h2>Three decades, <span class="light">told in milestones.</span></h2>
+      <p class="lede">From a single license to a multi-discipline mechanical contracting practice trusted on the GTA's most demanding builds.</p>
+    </div>
+
+    <div class="tl-modern rv-stagger">
+      <div class="tl-row">
+        <div class="tl-year">Early</div>
+        <div class="tl-content">
+          <h4>Apprenticeship begins</h4>
+          <p>Paul Postiglione enters the plumbing trade as an apprentice at 16, working alongside seasoned mechanical contractors across the GTA.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-year">Licensed</div>
+        <div class="tl-content">
+          <h4>Full plumbing license at 19</h4>
+          <p>Earns full provincial plumbing certification — one of the youngest journeymen in his cohort. Spends the next decade leading crews on commercial sites.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-year">Founded</div>
+        <div class="tl-content">
+          <h4>First independent shop</h4>
+          <p>Establishes his own contracting firm with a focus on design-build engagements that bigger contractors weren't willing to take on. Word travels fast among general contractors.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-year">Concord</div>
+        <div class="tl-content">
+          <h4>Concord Plumbing &amp; Heating Inc. is born</h4>
+          <p>Co-founds Concord with partner Pat to formalize the firm's expansion into integrated mechanical scope across the ICI sector. The partnership splits client engagement and field operations.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-year">Industry</div>
+        <div class="tl-content">
+          <h4>Joins the MCAT Board</h4>
+          <p>Appointed to the Board of the Mechanical Contractors Association of Toronto — and shortly after, named Chair of the Small Contractors Committee.</p>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-year">Today</div>
+        <div class="tl-content">
+          <h4>30+ years and counting</h4>
+          <p>Concord operates from a dedicated shop on Guided Court in Etobicoke, dispatching crews from UA Local 46 and SMW Local 30 to projects across the Greater Toronto Area.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values-section">
+  <div class="wrap-wide">
+    <div class="content-head center rv">
+      <div class="eyebrow">What we stand for</div>
+      <h2>Six values that <span class="light">show up on the job.</span></h2>
+      <p class="lede">These aren't on a poster in our shop. They're the standards every Concord crew is measured against, every day, on every site.</p>
+    </div>
+
+    <div class="values-grid rv-stagger">
+      <article class="value-card">
+        <div class="num">01</div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h4>Accountability</h4>
+        <p>One scope, one team, one signature on the schedule. We don't subcontract our way out of responsibility.</p>
+      </article>
+
+      <article class="value-card">
+        <div class="num">02</div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h4>Schedule discipline</h4>
+        <p>We work backwards from your immovable date. Every dependency tracked, every long-lead item ordered before you ask.</p>
+      </article>
+
+      <article class="value-card">
+        <div class="num">03</div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <h4>Plain talk</h4>
+        <p>Clear communication is half the job. No surprises in the field, no weasel-words in the email, no buried changes in the invoice.</p>
+      </article>
+
+      <article class="value-card">
+        <div class="num">04</div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-7h6v7"/></svg></div>
+        <h4>Built to spec</h4>
+        <p>Our crews don't approximate the drawings. Every joint, every fixture, every diffuser — installed to spec the first time.</p>
+      </article>
+
+      <article class="value-card">
+        <div class="num">05</div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <h4>Long partnerships</h4>
+        <p>Many of our biggest clients have been with us for over a decade. Repeat work is the only metric of trust that matters.</p>
+      </article>
+
+      <article class="value-card">
+        <div class="num">06</div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <h4>Trade-led</h4>
+        <p>Our partners are unionized journeymen — UA 46 plumbers and SMW 30 sheet metal workers. Trained, certified, paid fairly.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- AFFILIATIONS / UNIONS -->
+<section class="affiliations-section">
+  <div class="wrap-wide">
+    <div class="content-head rv">
+      <div class="eyebrow dark">Workforce &amp; affiliations</div>
+      <h2 style="color:#fff;">Two unions. <span style="color:var(--paper-d);font-weight:400;">One industry voice.</span></h2>
+      <p class="lede" style="color:var(--paper-d);">Concord crews are dispatched through two of Ontario's most respected mechanical-trade unions — and Paul represents small contractors at the GTA's leading industry body.</p>
+    </div>
+
+    <div class="affiliations-grid rv-stagger">
+      <article class="union-card">
+        <div class="union-tag"><span class="dot"></span>UA Local 46</div>
+        <div class="union-name">UA 46</div>
+        <div class="union-full">United Association · Plumbers &amp; Steamfitters</div>
+        <p class="union-desc">Concord's plumbing and steamfitting crews are sourced through UA Local 46 — the GTA's largest local representing Toronto's licensed plumbers, pipefitters, welders, and HVAC service personnel. Every journeyman on a Concord site has completed the full UA apprenticeship.</p>
+        <div class="union-stat">
+          <span class="n">3,500+</span>
+          <span class="l">Members in the local</span>
+        </div>
+      </article>
+
+      <article class="union-card">
+        <div class="union-tag"><span class="dot"></span>SMW Local 30</div>
+        <div class="union-name">SMW 30</div>
+        <div class="union-full">Sheet Metal Workers' International · Local 30</div>
+        <p class="union-desc">Our sheet metal and HVAC fabrication scope is delivered through SMW Local 30 — the union representing Toronto-area sheet metal workers since 1899. The local's training centre certifies every fitter, fabricator, and balancer that crosses our shop floor.</p>
+        <div class="union-stat">
+          <span class="n">1,800+</span>
+          <span class="l">Members in the local</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="industry-card rv">
+      <div class="left">
+        <span class="label">Industry body</span>
+        <span class="name">Mechanical Contractors Association of Toronto</span>
+      </div>
+      <span class="pos">Board · Chair, SCC</span>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="leadership-section">
+  <div class="wrap-wide">
+    <div class="content-head center rv">
+      <div class="eyebrow">Leadership</div>
+      <h2>The partners <span class="light">running the shop.</span></h2>
+    </div>
+
+    <div class="leadership-grid rv-stagger">
+      <article class="leader-card">
+        <div class="leader-avi">PP</div>
+        <div class="leader-content">
+          <h4>Paul Postiglione</h4>
+          <div class="role">Founder · Client Engagement</div>
+          <p>Licensed plumber, 30+ years in the trade. Sits on the MCAT Board and chairs the Small Contractors Committee. Owns client relationships, project pursuits, and the long view of the firm.</p>
+        </div>
+      </article>
+
+      <article class="leader-card">
+        <div class="leader-avi">PM</div>
+        <div class="leader-content">
+          <h4>Pat Marrocco</h4>
+          <div class="role">Partner · Field Operations</div>
+          <p>Runs the operational side — crew scheduling, jobsite supervision, fabrication shop, and trade coordination. The partner the foremen call when a problem needs solving in the field.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="cta-banner-inner rv-stagger">
+    <h2>Ready to work with us? <span class="light">Let's talk.</span></h2>
+    <p>Send us drawings, an RFP, or just a phone call. We'll come back with a clear, accountable plan.</p>
+    <div class="ctas">
+      <a href="contact.html" class="btn btn-primary dark">Start a project</a>
+      <a href="services.html" class="btn-link dark">Our services</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap-wide">
+    <div class="footer-disc">
+      Concord Plumbing &amp; Heating Inc. is a Toronto-based mechanical contractor serving the industrial, commercial, and institutional sectors. <strong>Proudly affiliated with United Association Local 46 and Sheet Metal Workers Local 30.</strong>
+    </div>
+    <div class="f-grid">
+      <div>
+        <h6>Studio</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sectors</h6>
+        <ul>
+          <li><a href="sector-commercial-office.html">Commercial Office</a></li>
+          <li><a href="sector-design-build.html">Design Build</a></li>
+          <li><a href="sector-institutional.html">Institutional</a></li>
+          <li><a href="sector-dealerships.html">Dealerships</a></li>
+          <li><a href="sector-retail-recreation.html">Retail / Recreation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <ul>
+          <li><a href="tel:9052650660">905-265-0660</a></li>
+          <li><a href="mailto:info@concordplumbing.ca">info@concordplumbing.ca</a></li>
+          <li><a href="https://www.linkedin.com/company/concord-plumbing-heating-ltd" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Address</h6>
+        <ul>
+          <li>102—86 Guided Court</li>
+          <li>Toronto, ON M9V 5H1</li>
+          <li>Canada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div>Copyright © 2026 Concord Plumbing &amp; Heating Inc. All rights reserved.</div>
+      <div class="links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="page.js"></script>
+</body>
+</html>

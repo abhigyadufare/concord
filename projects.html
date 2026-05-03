@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects — Concord Plumbing & Heating</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="projects.css">
+</head>
+<body class="projects-page">
+
+<!-- NAV -->
+<nav class="nav scrolled" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">C</span><span>Concord</span></a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <span class="has-dropdown">
+        <a href="projects.html">Sectors</a>
+        <div class="dropdown">
+          <a href="sector-commercial-office.html">Commercial Office <span></span></a>
+          <a href="sector-design-build.html">Design Build <span></span></a>
+          <a href="sector-institutional.html">Institutional <span></span></a>
+          <a href="sector-dealerships.html">Dealerships <span></span></a>
+          <a href="sector-retail-recreation.html">Retail &amp; Recreation <span></span></a>
+        </div>
+      </span>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Start a project ›</a>
+    <button class="menu-btn" id="mb" aria-label="Menu"><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile" id="nm">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="sector-commercial-office.html">Commercial Office</a>
+    <a href="sector-design-build.html">Design Build</a>
+    <a href="sector-institutional.html">Institutional</a>
+    <a href="sector-dealerships.html">Dealerships</a>
+    <a href="sector-retail-recreation.html">Retail &amp; Recreation</a>
+    <a href="projects.html">All Projects</a>
+    <a href="contact.html" style="color: var(--blue);">Contact</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="wrap-wide">
+    <div class="page-hero-inner rv-stagger">
+      <div class="eyebrow">Selected Work</div>
+      <h1 class="page-hero-title">A portfolio built across <span class="light">Toronto's skyline.</span></h1>
+      <p class="lede">Three decades of mechanical contracting across five sectors — explore the projects that define our practice.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY FILTER -->
+<section class="filter-section">
+  <div class="wrap-wide">
+    <div class="filter-bar rv">
+      <button class="filter-pill active" data-cat="all">
+        <span>All</span>
+        <span class="count" data-count-cat="all"></span>
+      </button>
+      <button class="filter-pill" data-cat="commercial-office">
+        <span>Commercial Office</span>
+        <span class="count" data-count-cat="commercial-office"></span>
+      </button>
+      <button class="filter-pill" data-cat="design-build">
+        <span>Design Build</span>
+        <span class="count" data-count-cat="design-build"></span>
+      </button>
+      <button class="filter-pill" data-cat="institutional">
+        <span>Institutional</span>
+        <span class="count" data-count-cat="institutional"></span>
+      </button>
+      <button class="filter-pill" data-cat="dealerships">
+        <span>Dealerships</span>
+        <span class="count" data-count-cat="dealerships"></span>
+      </button>
+      <button class="filter-pill" data-cat="retail-recreation">
+        <span>Retail &amp; Recreation</span>
+        <span class="count" data-count-cat="retail-recreation"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS GRID -->
+<section class="projects-section">
+  <div class="wrap-wide">
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Cards rendered by projects.js -->
+    </div>
+    <div class="projects-empty" id="projectsEmpty" hidden>
+      <p>No projects in this category yet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECT MODAL ============ -->
+<div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-backdrop" data-close></div>
+
+  <div class="modal-shell" role="document">
+
+    <!-- Close -->
+    <button class="modal-close" data-close aria-label="Close">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <line x1="6" y1="6" x2="18" y2="18"/>
+        <line x1="18" y1="6" x2="6" y2="18"/>
+      </svg>
+    </button>
+
+    <!-- Header -->
+    <header class="modal-head">
+      <div class="modal-cat" id="modalCat"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+    </header>
+
+    <!-- Carousel -->
+    <div class="carousel" id="carousel">
+      <div class="carousel-stage" id="carouselStage">
+        <!-- slides injected -->
+      </div>
+
+      <button class="car-arrow car-prev" data-dir="-1" aria-label="Previous image">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+      </button>
+      <button class="car-arrow car-next" data-dir="1" aria-label="Next image">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+
+      <div class="car-counter" id="carCounter">1 / 1</div>
+    </div>
+
+    <!-- Thumbnails -->
+    <div class="thumbs-wrap">
+      <div class="thumbs" id="thumbs">
+        <!-- thumbs injected -->
+      </div>
+    </div>
+
+    <!-- Three parameter sections -->
+    <div class="modal-meta">
+      <div class="meta-cell">
+        <div class="meta-label">Client</div>
+        <div class="meta-value" id="metaClient"></div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Location</div>
+        <div class="meta-value" id="metaLocation"></div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Scope</div>
+        <div class="meta-value" id="metaScope"></div>
+      </div>
+    </div>
+
+    <!-- Description -->
+    <div class="modal-body" id="modalBody"></div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap-wide">
+    <div class="footer-disc">
+      Concord Plumbing &amp; Heating Inc. is a Toronto-based mechanical contractor serving the industrial, commercial, and institutional sectors. <strong>Proudly affiliated with United Association Local 46 and Sheet Metal Workers Local 30.</strong>
+    </div>
+    <div class="f-grid">
+      <div>
+        <h6>Studio</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#highlights">Services</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Sectors</h6>
+        <ul>
+          <li><a href="projects.html?cat=commercial-office">Commercial Office</a></li>
+          <li><a href="projects.html?cat=design-build">Design Build</a></li>
+          <li><a href="projects.html?cat=institutional">Institutional</a></li>
+          <li><a href="projects.html?cat=dealerships">Dealerships</a></li>
+          <li><a href="projects.html?cat=retail-recreation">Retail / Recreation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Contact</h6>
+        <ul>
+          <li><a href="tel:9052650660">905-265-0660</a></li>
+          <li><a href="mailto:info@concordplumbing.ca">info@concordplumbing.ca</a></li>
+          <li><a href="https://www.linkedin.com/company/concord-plumbing-heating-ltd" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Address</h6>
+        <ul>
+          <li>102—86 Guided Court</li>
+          <li>Toronto, ON M9V 5H1</li>
+          <li>Canada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <div>Copyright © 2026 Concord Plumbing &amp; Heating Inc. All rights reserved.</div>
+      <div class="links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="project-data.js"></script>
+<script src="page.js"></script>
+<script src="projects.js"></script>
+</body>
+</html>
